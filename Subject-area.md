@@ -1,5 +1,5 @@
 ## About
-Enotes is a web-application that stores users' notes. A user can create his account using the registration form. Then he will be able to log in with it. The application will provide high notes management system. Notes have headers and bodies. Also, they have priority marks, which can be Low, Middle or High.
+Enotes is a web-application that stores users' notes. A user can create his account using the registration form. Then he will be able to log in with it. The application will provide high notes management system. Notes have headers and bodies. In addition, they have priority marks, which can be Low, Middle or High.
 
 ## Application features
 To application features included: 
