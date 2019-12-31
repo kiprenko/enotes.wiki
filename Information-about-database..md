@@ -4,4 +4,4 @@ For the project we use MySQL and for testing, we use in-memory H2.
 //TODO add diagram for it
 
 There is a database setup file:
-[setup](https://github.com/evgeniykiprenko/enotes/blob/master/dbSetUp.sql)
+[setup](https://github.com/evgeniykiprenko/enotes/blob/master/main.sql)
